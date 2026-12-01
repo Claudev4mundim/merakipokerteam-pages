@@ -8,7 +8,7 @@ encaminha cada subpasta para o projeto da LP, que continua no repositório dela:
 | https://pages.merakipokerteam.com.br/ | `site/index.html` (página base, com os links das LPs) | este |
 | https://pages.merakipokerteam.com.br/quiz/ | https://meraki-poker-quiz.pages.dev | `Claudev4mundim/meraki-poker-quiz` |
 | https://pages.merakipokerteam.com.br/mentoria/ | https://merika-poker-lp.pages.dev | `Claudev4mundim/merika-poker-lp` |
-| https://pages.merakipokerteam.com.br/maestria/ | https://meraki-poker-eight.vercel.app/maestria/ (Vercel) | `v4sitesia-alt/meraki-poker` (V3) |
+| https://pages.merakipokerteam.com.br/maestria/ | https://meraki-poker-eight.vercel.app/maestria/ (Vercel) | `Claudev4mundim/meraki-poker-lps` (V3) |
 
 Uma mudança numa LP é feita no repositório dela; ao publicar lá, ela aparece aqui também, sem deploy deste projeto.
 
